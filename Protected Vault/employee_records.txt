@@ -1,0 +1,3 @@
+ID: 101 | Name: Aarav Sharma | Role: Network Engineer | Clearance: Level 2
+ID: 102 | Name: Priya Nair | Role: SOC Analyst | Clearance: Level 3
+ID: 103 | Name: Karthik R | Role: Database Admin | Clearance: Level 3

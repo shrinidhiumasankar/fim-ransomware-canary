@@ -1,0 +1,4 @@
+Q4 Security Infrastructure Budget:
+- SIEM Upgrade: $4,500
+- Endpoint Detection Licenses: $3,200
+- Incident Response Training: $1,800

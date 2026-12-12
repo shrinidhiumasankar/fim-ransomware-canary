@@ -1,0 +1,18 @@
+[2026-12-12 20:52:48] EVENT: MODIFIED | FILE: budget_notes.txt | CANARY: False
+* **Severity Level:** Low
+* **What Likely Happened:** A standard text file (`budget_notes.txt`) was modified, which is a common and often benign user or application activity unless linked to sensitive system paths.
+* **Immediate Containment Step:** No immediate containment is required unless the file resides in a critical system directory or was modified by an unauthorized user account.
+* **Investigation Next Step:** Review the associated process, user account, and timestamp in the SIEM/EDR logs to confirm the legitimacy of the modification.
+--------------------------------------------------
+[2026-12-12 20:53:08] EVENT: MODIFIED | FILE: ~000_important_passwords.docx | CANARY: True
+* **Severity Level:** Critical
+* **What Likely Happened:** A ransomware strain or unauthorized actor has accessed and modified a known canary file, which is a deceptive tripwire specifically placed to detect automated encryption or tampering.
+* **Immediate Containment Step:** Isolate the affected host from the network immediately to prevent potential lateral movement and widespread encryption.
+* **Investigation Next Step:** Identify the user account and running processes associated with the modification timestamp, and pull EDR logs to trace the root cause and scope of the activity.
+--------------------------------------------------
+[2026-12-12 20:53:36] EVENT: CREATED | FILE: ignore_this_file.txt | CANARY: False
+* **Severity Level:** Low
+* **What Likely Happened:** A new, non-critical text file (`ignore_this_file.txt`) was created on the monitored system, potentially as part of normal user activity, software installation, or testing.
+* **Immediate Containment Step:** No containment needed; verify if the file creation aligns with authorized administrative or user actions.
+* **Investigation Next Step:** Check the process ID (PID) and user account associated with the file creation event to confirm legitimacy.
+--------------------------------------------------
